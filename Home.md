@@ -51,5 +51,3 @@ flowchart TB
 - [Python CLI implementation](../blob/main/langgraph_example_multi_agents.py)
 - [Runnable Jupyter notebook](../blob/main/langgraph_exmaple_multiagents.ipynb)
 - [Dependency manifest](../blob/main/requirements_langgraph_example.txt)
-
-> Paths and commands are based on the uploaded source. The project package repairs three identified source/documentation errors; see [Changes from Upload](Changes-from-Upload).
