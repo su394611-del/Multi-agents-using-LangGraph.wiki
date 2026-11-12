@@ -2,7 +2,7 @@
 
 ## Isolated functions vs. one integrated platform
 
-Each topic builds its own local graph and state classes. This is clear for teaching but does not create shared runtime infrastructure across examples.
+Each topic builds its own local graph and state classes. This is clear and avoids shared runtime infrastructure across examples.
 
 ## State schema choices
 
@@ -12,7 +12,7 @@ Each topic builds its own local graph and state classes. This is clear for teach
 
 ## Wrapper vs. direct subgraph
 
-The wrapper pattern works across different parent/child schemas by mapping values. Direct subgraph composition avoids mapping but requires shared state compatibility.
+The wrapper pattern works across different parent/child schemas by mapping values. Direct subgraph composition avoids mapping but requires compatible shared state.
 
 ## Message reducers
 
