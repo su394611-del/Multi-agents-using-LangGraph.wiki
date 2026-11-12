@@ -1,6 +1,6 @@
 # Testing and Validation
 
-## In the uploaded source
+## In the source
 
 `self_test(results)` checks deterministic outputs for the offline examples: greeting, factorial, normal/conditional edges, TypedDict routing, Pydantic errors, input/output/private schemas, reducers, message updates, and HR/IT subgraphs.
 
