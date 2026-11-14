@@ -1,6 +1,6 @@
 # Multi-Agent Workflows using LangGraph — Project Wiki
 
-> **What this repository implements:** 18 runnable LangGraph exercises: graph nodes, edges, routing, state schemas, reducers, messages and composable subgraphs. The HR/IT examples demonstrate modular workflow handoffs; this is not yet an autonomous multi-agent system.
+> **What this repository implements:** 18 runnable LangGraph exercises: graph nodes, edges, routing, state schemas, reducers, messages and composable subgraphs. The HR/IT examples demonstrate modular workflow handoffs; this is not yet an autonomous multi-agent system. **An autonomous agent will be implemented in the next iteration with its own GPT-style small LLM**.
 
 **Start here:** [Installation and Quickstart](Installation-and-Quickstart) · [Graph Examples](Graph-Examples) · [System Architecture](System-Architecture) · [Low-Level Design](Low-Level-Design).
 
