@@ -4,7 +4,7 @@
 Multi-Agents-LangGraph/
 ├── README.md
 ├── langgraph_example_multi_agents.py
-├── langgraph_exmaple_multiagents.ipynb
+├── langgraph_exmaple_multi_agents.ipynb
 ├── requirements_langgraph_example.txt
 ├── run_windows.cmd
 ├── .gitignore
