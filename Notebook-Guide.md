@@ -1,6 +1,6 @@
 # Jupyter Notebook Guide
 
-The original notebook is named **`langgraph_exmaple_multiagents.ipynb`** (the word `exmaple` is spelled this way in the uploaded file). It defines its own helpers and examples; it is not a wrapper around the `.py` script.
+The original notebook is named **`langgraph_exmaple_multi_agents.ipynb`. It defines its own helpers and examples; it is not a wrapper around the `.py` script.
 
 ## Steps
 
