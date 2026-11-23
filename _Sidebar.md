@@ -24,4 +24,3 @@
   - [[Troubleshooting]]
 - [[Design Tradeoffs|Design-Tradeoffs]]
 - [[Future Enhancements|Future-Enhancements]]
-- [[Changes from Upload|Changes-from-Upload]]

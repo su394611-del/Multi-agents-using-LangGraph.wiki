@@ -48,6 +48,6 @@ flowchart TB
 
 ## Code links
 
-- [Python CLI implementation](../blob/main/langgraph_example_multi_agents.py)
-- [Runnable Jupyter notebook](../blob/main/langgraph_exmaple_multiagents.ipynb)
-- [Dependency manifest](../blob/main/requirements_langgraph_example.txt)
+- [Python CLI implementation](https://github.com/su394611-del/Multi-agents-using-LangGraph/blob/main/langgraph_example_multi_agents.py)
+- [Runnable Jupyter notebook](https://github.com/su394611-del/Multi-agents-using-LangGraph/blob/main/langgraph_exmaple_multi_agents.ipynb)
+- [Dependency manifest](https://github.com/su394611-del/Multi-agents-using-LangGraph/blob/main/requirements_langgraph_example.txt)

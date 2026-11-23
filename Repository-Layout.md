@@ -1,30 +1,12 @@
 # Repository Layout
 
-```text
-Multi-Agents-LangGraph/
-├── README.md
-├── langgraph_example_multi_agents.py
-├── langgraph_exmaple_multi_agents.ipynb
-├── requirements_langgraph_example.txt
-├── run_windows.cmd
-├── .gitignore
-├── .env.example
-├── wiki/
-│   ├── Home.md
-│   ├── System-Architecture.md
-│   ├── Low-Level-Design.md
-│   ├── _Sidebar.md
-│   └── ... other Wiki pages
-├── diagrams/
-│   ├── 01-System-HLD.mmd
-│   ├── 03-Low-Level-Class-Design.mmd
-│   └── ... other Mermaid sources
-├── scripts/
-│   ├── publish-wiki.ps1
-│   └── publish-wiki.cmd
-└── docs/
-    ├── PUBLISHING.md
-    └── CHANGES_FROM_UPLOAD.md
-```
+| File or directory | Purpose |
+|---|---|
+| `Multi-agents-using-LangGraph/` | Code repository root |
+| `langgraph_example_multi_agents.py` | CLI and graph examples |
+| `langgraph_exmaple_multi_agents.ipynb` | Notebook companion |
+| `requirements_langgraph_example.txt` | Python dependencies |
+| `run_windows.cmd` | Windows launcher for the offline examples |
+| `docs/` | GitHub Pages source |
 
-The original five filenames are all present at the top level. `wiki/` is included in the **code-repository ZIP for convenience**, but GitHub Wiki pages render only after you publish these Markdown files to the separate `.wiki.git` repository. The publishing script does this safely.
+The [Wiki repository](https://github.com/su394611-del/Multi-agents-using-LangGraph.wiki.git) contains this documentation. See [[CLI Reference|CLI-Reference]] for exporting Mermaid diagrams locally.
